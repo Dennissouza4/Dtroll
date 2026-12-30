@@ -5,6 +5,10 @@
 o dtroll é apenas um app que eu criei no tédio pra zoar um amigo meu
 o app funciona interceptando seu microfone e reproduzindo ele num canal de saida de audio
 
+ja vou falar
+o app foi feito usando IA
+Eu fiz bug fix e varias alteração tmb mas quem fundou isso foi IA então nem se impressione com os comentarios no código tlgd
+
 ## Visão geral
 
 o dtroll literalmente pega teu mic e reproduz num canal de audio
